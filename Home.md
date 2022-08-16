@@ -190,23 +190,23 @@ gui:
     create: "创建一个背包"
     delete: "删除一个背包"
     config: "配置"
-    configuration: "&r配置" #
+    configuration: "&r配置"
     keepBackpack: "保留背包"
     current: "目前: "
     back: "返回"
     search: "搜索玩家"
     has: "%player% 有一个背包"
     hasNot: "%player% 没有背包"
-    size: "&r小" #
+    size: "&r小"
   config:
     gamerule: "游戏规则keepBackpack现在被设置了: %bool%"
     changeSize: "%size% 大小设置为 %num% 行"
     small: "小背包不能比中背包大"
     large: "大背包不能比中背包小"
   create:
-    title: "&r在线玩家 (%size%)" #
+    title: "&r在线玩家 (%size%)"
   delete:
-    title: "&r在线玩家 (删除)" #
+    title: "&r在线玩家 (删除)"
   open:
     small: "小背包"
     medium: "中背包"
@@ -219,7 +219,7 @@ config:
   help: "使用/bp help来查看命令"
   update: "背包有了新的更新"
   notUpdate: "背包是最新的版本"
-  title: "&r%player% 的背包" #
-  backpacks: "&r背包" #
+  title: "&r%player% 的背包"
+  backpacks: "&r背包"
   ```
 </details>
