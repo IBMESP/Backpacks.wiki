@@ -1,5 +1,4 @@
 Welcome to the Backpacks wiki!
-Welcome to the TicTacToe wiki!
 # Language files
 ### English 
 </details>
